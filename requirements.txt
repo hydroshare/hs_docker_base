@@ -8,11 +8,12 @@ bagit==1.5.4
 bleach==6.2.0
 boto3==1.37.5
 celery==5.5.2
+certifi>=2026.10.18
 colorama==0.4.6
 coreapi==2.3.3
 crispy-bootstrap3==2024.1
 debugpy==1.6.4
-deepdiff==8.4.2
+deepdiff>=8.6.1
 defusedxml==0.7.1
 Deprecated==1.2.13
 django>=4.2.8,<4.3
@@ -72,7 +73,7 @@ netCDF4==1.7.2
 OWSLib==0.28.1
 paramiko==3.4.0
 pipdeptree==2.25.0
-Pillow==11.3.0
+Pillow==13.0.0
 probablepeople==0.5.4
 psycopg==3.1.20
 psycopg2==2.9.5
