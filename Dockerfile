@@ -51,7 +51,9 @@ RUN curl -fsSL https://deb.nodesource.com/setup_23.x -o nodesource_setup.sh \
     && bash nodesource_setup.sh \
     && apt-get install -y nodejs
 
-RUN npm install -g phantomjs-prebuilt
+RUN npm uninstall -g phantomjs-prebuilt && rm -f /usr/bin/phantomjs
+RUN npm install -g npm@11.21.3 && npm cache clean --force
+RUN pip install --upgrade pip
 
 WORKDIR /
 
